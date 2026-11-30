@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<votaciones>
+    <votosSindicato sindicato="CGT">
+        <colegio codigo="SE-003">
+            <nombre>Mesa Vega del Guadalquivir</nombre>
+            <localidad>Lora del Río</localidad>
+        </colegio>
+        <numVotos>23</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="CGT">
+        <colegio codigo="SE-005">
+            <nombre>Mesa Campiña</nombre>
+            <localidad>Écija</localidad>
+        </colegio>
+        <numVotos>72</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="ANPE">
+        <colegio codigo="SE-001">
+            <nombre>Mesa Sevilla Centro</nombre>
+            <localidad>Sevilla</localidad>
+        </colegio>
+        <numVotos>112</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="SAF">
+        <colegio codigo="SE-002">
+            <nombre>Mesa Aljarafe</nombre>
+            <localidad>Mairena del Aljarafe</localidad>
+        </colegio>
+        <numVotos>30</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="USTEA">
+        <colegio codigo="SE-001">
+            <nombre>Mesa Sevilla Centro</nombre>
+            <localidad>Sevilla</localidad>
+        </colegio>
+        <numVotos>140</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="CSIF">
+        <colegio codigo="SE-003">
+            <nombre>Mesa Vega del Guadalquivir</nombre>
+            <localidad>Lora del Río</localidad>
+        </colegio>
+        <numVotos>51</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="anpe">
+        <colegio codigo="SE-001">
+            <nombre>Mesa Sevilla Centro</nombre>
+            <localidad>Sevilla</localidad>
+        </colegio>
+        <numVotos>40</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="UGT">
+        <colegio codigo="SE-006">
+            <nombre>Mesa Bajo Guadalquivir</nombre>
+            <localidad>Utrera</localidad>
+        </colegio>
+        <numVotos>89</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="CCOO">
+        <colegio codigo="">
+            <nombre>Mesa Aljarafe</nombre>
+            <localidad>Mairena del Aljarafe</localidad>
+        </colegio>
+        <numVotos>15</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="CSIF">
+        <colegio codigo="SE-005">
+            <nombre>Mesa Campiña</nombre>
+            <localidad>Écija</localidad>
+        </colegio>
+        <numVotos>30</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="CCOO">
+        <colegio codigo="SE-006">
+            <nombre>Mesa Bajo Guadalquivir</nombre>
+            <localidad>Utrera</localidad>
+        </colegio>
+        <numVotos>26</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="USTEA">
+        <colegio codigo="SE-003">
+            <nombre>Mesa Vega del Guadalquivir</nombre>
+            <localidad>Lora del Río</localidad>
+        </colegio>
+        <numVotos>122</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="ugt">
+        <colegio codigo="SE-003">
+            <nombre>Mesa Vega del Guadalquivir</nombre>
+            <localidad>Lora del Río</localidad>
+        </colegio>
+        <numVotos>12</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="CCOO">
+        <colegio codigo="SE-003">
+            <nombre>Mesa Vega del Guadalquivir</nombre>
+            <localidad>Lora del Río</localidad>
+        </colegio>
+        <numVotos>-12</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="USTEA">
+        <colegio codigo="SE-006">
+            <nombre>Mesa Bajo Guadalquivir</nombre>
+            <localidad>Utrera</localidad>
+        </colegio>
+        <numVotos>122</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="ANPE">
+        <colegio codigo="SE-006">
+            <nombre>Mesa Bajo Guadalquivir</nombre>
+            <localidad>Utrera</localidad>
+        </colegio>
+        <numVotos>71</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="CCOO">
+        <colegio codigo="SE-004">
+            <nombre>Mesa Sierra Norte</nombre>
+            <localidad>Constantina</localidad>
+        </colegio>
+        <numVotos>76</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="CSIF">
+        <colegio codigo="SE-002">
+            <nombre>Mesa Aljarafe</nombre>
+            <localidad>Mairena del Aljarafe</localidad>
+        </colegio>
+        <numVotos>74</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="ANPE">
+        <colegio codigo="SE-003">
+            <nombre>Mesa Vega del Guadalquivir</nombre>
+            <localidad>Lora del Río</localidad>
+        </colegio>
+        <numVotos>cuarenta</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="USTEA">
+        <colegio codigo="SE-002">
+            <nombre>Mesa Aljarafe</nombre>
+            <localidad>Mairena del Aljarafe</localidad>
+        </colegio>
+        <numVotos>69</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="ANPE">
+        <colegio codigo="SE-004">
+            <nombre>Mesa Sierra Norte</nombre>
+            <localidad>Constantina</localidad>
+        </colegio>
+        <numVotos>32</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="CCOO">
+        <colegio codigo="SE-005">
+            <nombre>Mesa Campiña</nombre>
+            <localidad>Écija</localidad>
+        </colegio>
+        <numVotos>46</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="Ccoo">
+        <colegio codigo="SE-001">
+            <nombre>Mesa Sevilla Centro</nombre>
+            <localidad>Sevilla</localidad>
+        </colegio>
+        <numVotos>53</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="CGT">
+        <colegio codigo="SE-001">
+            <nombre>Mesa Sevilla Centro</nombre>
+            <localidad>Sevilla</localidad>
+        </colegio>
+        <numVotos>116</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="CSIF">
+        <colegio codigo="SE-006">
+            <nombre>Mesa Bajo Guadalquivir</nombre>
+            <localidad>Utrera</localidad>
+        </colegio>
+        <numVotos>49</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="CGT">
+        <colegio codigo="SE-006">
+            <nombre>Mesa Bajo Guadalquivir</nombre>
+            <localidad>Utrera</localidad>
+        </colegio>
+        <numVotos>157</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="CCOO">
+        <colegio codigo="SE-003">
+            <nombre>Mesa Vega del Guadalquivir</nombre>
+            <localidad>Lora del Río</localidad>
+        </colegio>
+        <numVotos>24</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="CCOO">
+        <colegio codigo="SE-002">
+            <nombre>Mesa Aljarafe</nombre>
+            <localidad>Mairena del Aljarafe</localidad>
+        </colegio>
+        <numVotos>87</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="USTEA">
+        <colegio codigo="SE-004">
+            <nombre>Mesa Sierra Norte</nombre>
+            <localidad>Constantina</localidad>
+        </colegio>
+        <numVotos>30</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="UGT">
+        <colegio codigo="SE-005">
+            <nombre>Mesa Campiña</nombre>
+            <localidad>Écija</localidad>
+        </colegio>
+        <numVotos>116</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="CSIF">
+        <colegio codigo="SE-004">
+            <nombre>Mesa Sierra Norte</nombre>
+            <localidad>Constantina</localidad>
+        </colegio>
+        <numVotos>156</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="CGT">
+        <colegio codigo="SE-006">
+            <nombre>Mesa Bajo Guadalquivir</nombre>
+            <localidad>Utrera</localidad>
+        </colegio>
+        <numVotos></numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="CSIF">
+        <colegio codigo="SE-001">
+            <nombre>Mesa Sevilla Centro</nombre>
+            <localidad>Sevilla</localidad>
+        </colegio>
+        <numVotos>95</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="ANPE">
+        <colegio codigo="SE-002">
+            <nombre>Mesa Aljarafe</nombre>
+            <localidad>Mairena del Aljarafe</localidad>
+        </colegio>
+        <numVotos>152</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="ANPE">
+        <colegio codigo="SE-005">
+            <nombre>Mesa Campiña</nombre>
+            <localidad>Écija</localidad>
+        </colegio>
+        <numVotos>159</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="USTEA">
+        <colegio codigo="SE-005">
+            <nombre>Mesa Campiña</nombre>
+            <localidad>Écija</localidad>
+        </colegio>
+        <numVotos>27</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="CSIF">
+        <colegio codigo="SE-001">
+            <nombre>Mesa Sevilla Centro</nombre>
+            <localidad>Sevilla</localidad>
+        </colegio>
+        <numVotos>90</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="CGT">
+        <colegio codigo="SE-004">
+            <nombre>Mesa Sierra Norte</nombre>
+            <localidad>Constantina</localidad>
+        </colegio>
+        <numVotos>38</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="UGT">
+        <colegio codigo="SE-004">
+            <nombre>Mesa Sierra Norte</nombre>
+            <localidad>Constantina</localidad>
+        </colegio>
+        <numVotos>123</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="CGT">
+        <colegio codigo="SE-002">
+            <nombre>Mesa Aljarafe</nombre>
+            <localidad>Mairena del Aljarafe</localidad>
+        </colegio>
+        <numVotos>108</numVotos>
+    </votosSindicato>
+    <votosSindicato sindicato="UGT">
+        <colegio codigo="SE-002">
+            <nombre>Mesa Aljarafe</nombre>
+            <localidad>Mairena del Aljarafe</localidad>
+        </colegio>
+        <numVotos>60</numVotos>
+    </votosSindicato>
+</votaciones>
