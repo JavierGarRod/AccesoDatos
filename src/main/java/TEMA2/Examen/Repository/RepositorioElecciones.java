@@ -45,7 +45,7 @@ public class RepositorioElecciones implements IRepositorioElecciones{
 		
 		while(i<repoElecciones.size()) {
 			VotosSindicato voto=repoElecciones.get(i);
-			if(voto.getSindicato().equals(sindicato)) {
+			if(voto.getSindicato()==sindicato) {
 				votosPorSindicato.add(voto);
 			}
 			
